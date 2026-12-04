@@ -1,0 +1,5 @@
+name: "frontend-design"
+title: "Frontend Design"
+description: "Guidance for distinctive, intentional visual design when building a new web page or Space or reshaping an existing one, so the result reads as a deliberate choice rather than a templated default."
+category: "Creation"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "better-ui"
+title: "Better UI"
+description: "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states, for web pages and Spaces."
+category: "Creation"
+include_in_prompt: false

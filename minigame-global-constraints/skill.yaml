@@ -1,0 +1,5 @@
+name: "minigame-global-constraints"
+title: "小游戏全局约束"
+description: "Cross-game constraint checklist for hand-written Canvas WeChat mini-games: the five AI-dev pitfalls (dynamic UI drawing, script sprawl, oversized assets, duplicate generation, uncached resources) plus eight chapters of rules with hard numbers (100 KiB per UI file, 10/15/30/50/100/250 KiB tight-package budgets, 2% position tolerance, 4MB main package). Use when starting a new mini-game, adding a scene, system or art asset, or auditing a game before publish. Distilled from a public article on global constraints for mini-game development (X @clanhj611), verified against the original; Cocos-specific parts translated to a hand-written Canvas stack."
+category: "Creation"
+include_in_prompt: false

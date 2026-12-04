@@ -1,0 +1,5 @@
+name: "android-lint-fix"
+title: "Android app lint fixes"
+description: "Fix Android lint findings in batches (L1 constants and overrides, L2 string extraction, service catalog data-ization), rebuild the lint baseline, and verify with clean builds."
+category: "Work and knowledge"
+include_in_prompt: false

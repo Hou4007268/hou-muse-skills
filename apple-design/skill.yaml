@@ -1,0 +1,5 @@
+name: "apple-design"
+title: "Apple Design"
+description: "HIG-based UI reviewer: audits your app and website screens against Apple Human Interface Guidelines in five lenses (accessibility first), with severity-tagged findings and concrete fixes. Use when reviewing an App or website UI, or when the user names Apple Design. Not for your Canvas mini-game (its own playful style, not Apple minimalism). Complements Hallmark (generation floor) and ui-ux-pro-max (palette/font data) — apple-design is the reviewer."
+category: "Creation"
+include_in_prompt: false

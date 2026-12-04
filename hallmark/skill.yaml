@@ -1,0 +1,5 @@
+name: "hallmark"
+title: "Hallmark"
+description: "Anti-AI-slop design skill: a hard floor of 16 rules plus theme direction so new web pages look designed, not generated. Use when building or designing a new page, a Space, or an artifact page, when a page looks template-made, or when the user names Hallmark; use its redesign/audit verbs only when the user names Hallmark. Complements ui-ux-pro-max (the style/palette/font lookup) — Hallmark sets the floor and direction, ui-ux-pro-max supplies the tokens."
+category: "Creation"
+include_in_prompt: false

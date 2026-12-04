@@ -1,0 +1,8 @@
+name: hide_my_email
+title: "Hide My Email — iCloud+ 隐藏邮件地址自动生成"
+description: "Generate iCloud+ Hide My Email addresses on the user's Mac with random labels, 5 per run, saved to a local desktop file, stopping immediately on Apple rate limits."
+category: "Learning and customization"
+include_in_prompt: true
+availability:
+  confidential_vm: true
+status: available

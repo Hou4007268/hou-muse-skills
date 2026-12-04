@@ -1,0 +1,5 @@
+name: "better-typography"
+title: "Better Typography"
+description: "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation, for web pages and Spaces."
+category: "Creation"
+include_in_prompt: false

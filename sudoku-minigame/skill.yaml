@@ -1,0 +1,5 @@
+name: "canvas-minigame-sudoku"
+title: "Canvas mini-game development (Sudoku x pixel-art)"
+description: "Develop, modify, review or publish a hand-drawn Canvas WeChat mini-game: design yardsticks, unlock chain, coin economy, smoke tests, and the build-machine transfer and preview flow. Use when the user asks to change the game, fix UI, review it, add a feature or send a preview — follow the locked rules instead of re-deriving them each round."
+category: "Creation"
+include_in_prompt: false

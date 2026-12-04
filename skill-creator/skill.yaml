@@ -1,0 +1,5 @@
+name: "skill-creator"
+title: "Skill Creator"
+description: "Create a new custom skill from a repeated workflow, or improve an existing one, with intent capture, a draft, test prompts, user review, and iteration. Use whenever the user asks for a skill, wants a fixed workflow written down as one, or says the same work keeps repeating."
+category: "Learning and customization"
+include_in_prompt: false

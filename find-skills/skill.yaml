@@ -1,0 +1,5 @@
+name: "find-skills"
+title: "Find Skills"
+description: "Discover installable agent skills when the user asks how to do something, whether a skill exists for it, or wants to extend capabilities: check the skills.sh leaderboard first, then search with npx skills find, verify install count, source reputation and GitHub stars before recommending, and install only after the user agrees, through this workspace's own skill-install procedure. Distilled from vercel-labs/skills find-skills, adapted to Muse."
+category: "Creation"
+include_in_prompt: false

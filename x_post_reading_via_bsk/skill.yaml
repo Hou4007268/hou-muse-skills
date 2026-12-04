@@ -1,0 +1,6 @@
+name: x_post_reading_via_bsk
+title: Read an X Post Through the Mac Logged-In Browser
+description: Read an x.com post the user forwards, through the Mac logged-in Chrome browser, when the cloud browser is blocked, and give a plain true or false verdict on the claim.
+category: Media
+include_in_prompt: false
+status: available

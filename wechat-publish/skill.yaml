@@ -1,0 +1,8 @@
+name: wechat_publish
+title: "WeChat official account publishing"
+description: "Publish a WeChat official account article draft: build the HTML and cover on the build machine, create the draft on the server through the WeChat API, dedupe by title, and verify it in the draft box before the user sends it by hand."
+category: "Work and knowledge"
+include_in_prompt: true
+availability:
+  confidential_vm: true
+status: available
