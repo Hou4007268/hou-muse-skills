@@ -54,9 +54,9 @@ Claude Code's eval harness did not port: the viewer (`eval-viewer/generate_revie
 
 - Save a custom skill under `~/workspace/custom-skills/<skill_name>/` with `SKILL.md` beside `skill.yaml`, following the template at `/opt/muse/skills/custom-connector-setup/templates/skill/`.
 
-- Keep the name snake_case and matching the folder name.
+- The name matches the folder name exactly. Pick snake_case or kebab-case for a new skill and register it verbatim; do not rename existing folders to fit a convention.
 
-- Put the metadata in `skill.yaml` (name, title, description, category, include_in_prompt) and keep `SKILL.md` free of frontmatter: the file holds the instructions alone.
+- Metadata lives in both places by design: `SKILL.md` frontmatter (name + description with Use-on triggers, the routing surface) and `skill.yaml` (title/category/include_in_prompt). Keep the two descriptions in sync when either changes — drift between them is the known failure. Write skills so they can be desensitized for a public repo (no account lists, replaceable paths).
 
 - Write the description as the primary triggering mechanism: include both what the skill does AND specific contexts for when to use it, and put all "when to use" information there, not in the body.
 

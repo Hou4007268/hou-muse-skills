@@ -35,7 +35,7 @@ Searchable local UI/UX data: 80 searchable styles (51 active), 194 product palet
 - `references/quick-reference.md` — the full rule set for all 10 priority categories.
 - `references/pro-rules.md` — professional UI rules plus the canonical pre-delivery checklist.
 
-What was deliberately NOT ported: the original's Python search script (`scripts/search.py` and the rest of `scripts/`), the CLI, the Next.js gallery, the example projects, and the font files. Four small catalog-metadata files were also left out (`app-interface.csv`, `react-performance.csv`, `catalog-summary.json`, `data-provenance.json`) — they describe the data set itself, not design choices. Consequence: look things up by reading the data files directly (below) instead of running a search command; if a lookup returns 0 results, retry once, then fall back to the priority table and say so explicitly — do not present a fallback as a database match.
+What was deliberately NOT ported: the original's Python search script (`scripts/search.py` and the rest of `scripts/`), the CLI, the Next.js gallery, the example projects, and the font files. Consequence: look things up by reading the data files directly (below) instead of running a search command; if a lookup returns 0 results, retry once, then fall back to the priority table and say so explicitly — do not present a fallback as a database match.
 
 ## Rule categories by priority
 

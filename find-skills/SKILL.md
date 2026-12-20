@@ -54,7 +54,7 @@ npx skills find [query] [--owner <owner>]
 用户点头后，按这边的规矩装：
 
 1. 从 GitHub 取回该技能的 SKILL.md 全文读一遍。
-2. 只提炼规则，用自己的话写进 `~/workspace/custom-skills/<技能名>/SKILL.md`；原文不整段搬，脚本不搬（hallmark / apple-design 就是这么装的）。
+2. 只提炼规则，用自己的话写进 `~/workspace/custom-skills/<技能名>/SKILL.md`；原文不整段搬，脚本默认不搬；带脚本的技能须先审计脚本再装。
 3. 写 `skill.yaml`（name、title、description、category、include_in_prompt: false）。
 4. 在 `~/config/skills.yaml` 按字母顺序登记（`  <技能名>:\n    status: available`）。
 5. 在研究笔记里记一行（`~/workspace/research_notes/INDEX.md`），说明来源与核实结果。

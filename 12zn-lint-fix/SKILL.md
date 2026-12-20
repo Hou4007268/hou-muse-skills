@@ -144,7 +144,9 @@ not as targets for your app.)
   the exact number of lines removed (example: TypographyDashes 246→244,
   475→471). Verify each added key this way instead of treating it as a
   regression.
-- Commit and push with `pull --rebase` first and no force push. End with
+- Commit and push with `pull --rebase` first and no force push. (App repo
+  only — the companion website repo forbids `pull --rebase` because its
+  sitemap files carry the immutable flag.) End with
   a clean worktree. Write the implementation record to your audit-notes
   folder before merging it into the handover doc.
 

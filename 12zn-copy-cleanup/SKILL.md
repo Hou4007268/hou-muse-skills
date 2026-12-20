@@ -83,7 +83,10 @@ across ~18 pages.
    (`--check`); only apply when everything passes. Back up originals to
    a dated directory under `/tmp/` before applying.
 6. Deploy: `git fetch` (only proceed when HEAD matches the remote's main
-   branch; do not run `git pull --rebase` here); clear the immutable flag
+   branch; do not run `git pull --rebase` in this website repo — the
+   sitemap files carry the immutable flag and the worktree usually has a
+   pre-existing sitemap modification, so a rebase collides with both; the
+   companion app repo uses the opposite rule); clear the immutable flag
    → apply → restore the flag → confirm with `lsattr`; check
    `git --no-pager status --short` (it should list only the pages you
    changed plus any pre-existing sitemap modification); commit only the
